@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Oatmeal (1 bowl)",
+    "calories": 154,
+    "protein_g": 6,
+    "carbs_g": 27,
+    "fat_g": 3
+  },
+  {
+    "name": "Boiled egg (1 egg)",
+    "calories": 78,
+    "protein_g": 6.3,
+    "carbs_g": 0.6,
+    "fat_g": 5.3
+  },
+  {
+    "name": "Cooked rice (1 cup)",
+    "calories": 205,
+    "protein_g": 4.3,
+    "carbs_g": 45,
+    "fat_g": 0.4
+  },
+  {
+    "name": "Chicken breast (100 g)",
+    "calories": 165,
+    "protein_g": 31,
+    "carbs_g": 0,
+    "fat_g": 3.6
+  },
+  {
+    "name": "Apple (1 medium)",
+    "calories": 95,
+    "protein_g": 0.5,
+    "carbs_g": 25,
+    "fat_g": 0.3
+  },
+  {
+    "name": "Dal (1 cup)",
+    "calories": 198,
+    "protein_g": 12,
+    "carbs_g": 34,
+    "fat_g": 4
+  },
+  {
+    "name": "Paneer (100 g)",
+    "calories": 265,
+    "protein_g": 18,
+    "carbs_g": 4,
+    "fat_g": 20
+  },
+  {
+    "name": "Roti (1 piece)",
+    "calories": 110,
+    "protein_g": 3,
+    "carbs_g": 22,
+    "fat_g": 1.5
+  }
+]
